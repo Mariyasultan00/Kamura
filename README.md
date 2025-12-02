@@ -1,5 +1,5 @@
 # Kamura
-# Kamura
+
 
 **Kamura** is an exciting anime-themed card game that lets players collect, battle, and strategize with unique character cards. Designed for fans of anime and card games alike, Kamura combines strategy, luck, and fandom into a fun, interactive experience.
 
